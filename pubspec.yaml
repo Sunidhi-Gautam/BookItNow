@@ -1,0 +1,78 @@
+name: bookitnow
+description: A new Flutter application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  retrofit: ^4.7.2
+  json_annotation: ^4.9.0
+  carousel_slider: ^5.1.1
+  intl: ^0.18.1
+  youtube_player_flutter: ^9.1.2
+  shared_preferences: ^2.2.0
+  rxdart: ^0.28.0
+  flutter_bloc: ^9.1.1
+  bloc: ^9.0.0
+  flutter_stripe: ^12.0.2
+  google_maps_flutter: ^2.13.1
+  flutter_svg: ^2.2.1
+  freezed_annotation: ^3.1.0
+  flutter_lints: ^6.0.0
+  shimmer: ^3.0.0
+  equatable: ^2.0.5
+  dio: ^5.9.0
+  sqflite: ^2.4.2
+  meta: ^1.16.0
+  bloc_test: ^10.0.0
+  test: ^1.26.2
+  firebase_core: ^4.1.0
+  firebase_auth: ^6.0.2
+  google_maps_flutter_platform_interface: ^2.13.0
+  google_sign_in: ^6.2.0
+  dotted_border: 3.1.0
+  http: ^0.13.5
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  sprintf: ^7.0.0
+  uuid: ^4.5.0
+  freezed: ^3.2.3
+  retrofit_generator: ^10.0.1
+  build_runner: ^2.7.1
+  json_serializable: ^6.11.1
+  cupertino_icons: ^1.0.8
+
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: fonts/Poppins-Regular.otf
+          weight: 400
+        - asset: fonts/Poppins-Medium.otf
+          weight: 500
+        - asset: fonts/Poppins-SemiBold.otf
+          weight: 600
+    - family: Oswald
+      fonts:
+        - asset: fonts/Oswald-Regular.ttf
+          weight: 400
+
+  assets:
+    - assets/
+    - images/
+    - images/movie/
+    - images/events/
+    - images/plays/
+    - images/casts/
+    - images/cines/

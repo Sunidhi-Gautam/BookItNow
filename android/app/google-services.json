@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897224210083",
+    "project_id": "book-it-now-25",
+    "storage_bucket": "book-it-now-25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897224210083:android:a8fbbe2e0f367ffb53b116",
+        "android_client_info": {
+          "package_name": "com.example.book_it_now"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoLB1sXsigh0I5EuCywyXRrayLif3dV94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
